@@ -6,6 +6,16 @@ No card border, no menus, no text overlays, no manual controls—it opens edge-t
 
 ---
 
+## 🌸 Live Demo
+
+**Explore Enchanted Garden:** [Visit Live Website](https://enchanted-garden-eight.vercel.app)
+
+Experience an interactive 3D floral story with beautiful animations and immersive interactions.
+
+🔗 **Live Link:** https://enchanted-garden-eight.vercel.app
+
+---
+
 ## Visual Journey
 
 ```text
